@@ -2,7 +2,7 @@
 
 Real-time safety helmet detection for construction sites and workplaces, built with **YOLOv8** and deployed with a **Streamlit** web app. Upload an image, a video, or use your camera and get instant detections.
 
-🔗 **Live Demo:** [your-app-name.streamlit.app](https://your-app-name.streamlit.app) <!-- replace after deploying -->
+🔗 **Live Demo:** [Helmet-detection.streamlit.app](https://helmet-detection-o8zhuknehtfdizf4asel5j.streamlit.app/) <!-- replace after deploying -->
 
 ![App Screenshot](assets/Streamlit-helmet-detection.png)
 
