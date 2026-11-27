@@ -4,7 +4,7 @@ Real-time safety helmet detection for construction sites and workplaces, built w
 
 🔗 **Live Demo:** [your-app-name.streamlit.app](https://your-app-name.streamlit.app) <!-- replace after deploying -->
 
-![App Screenshot](Streamlit-helmet-detection.png)
+![App Screenshot](assets/Streamlit-helmet-detection.png)
 
 ---
 
@@ -36,7 +36,7 @@ Validation mAP@50 reached **97.9%** at the end of training.
 |---|---|
 | ![results](assets/results.png) | ![cm](assets/confusion_matrix.png) |
 
-![PR Curve](assets/PR_curve.png)
+![PR Curve](assets/BoxPR_curve.png)
 
 ---
 
@@ -124,7 +124,7 @@ Then open http://localhost:8501 in your browser.
 ## 🛠️ Tech Stack
 
 - [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics)
-- [Streamlit](https://streamlit.io)
+- [Streamlit](https://helmet-detection-o8zhuknehtfdizf4asel5j.streamlit.app/)
 - OpenCV, Pillow, NumPy
 - Google Colab (training)
 
@@ -147,7 +147,7 @@ Then open http://localhost:8501 in your browser.
 
 ## 👩‍💻 Author
 
-**Yasmin** — Computer Science student
+**Yasmin** — Computer Science Graduate
 GitHub: [@yasmin401](https://github.com/yasmin401)
 
 ## 📄 License
