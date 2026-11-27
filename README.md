@@ -4,7 +4,7 @@ Real-time safety helmet detection for construction sites and workplaces, built w
 
 🔗 **Live Demo:** [your-app-name.streamlit.app](https://your-app-name.streamlit.app) <!-- replace after deploying -->
 
-![App Screenshot](assets/ui_home.png)
+![App Screenshot](Streamlit-helmet-detection.png)
 
 ---
 
